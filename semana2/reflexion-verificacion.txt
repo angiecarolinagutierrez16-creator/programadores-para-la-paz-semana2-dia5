@@ -1,8 +1,8 @@
 Reflexión de verificación responsable
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Anyi Carolina Gutiérrez Castro
+Fecha:01/05/2026
+Nombre de la rama: anyi-gutierrez
 
 Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 
@@ -11,4 +11,5 @@ Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 3. ¿Por qué la accesibilidad también es una forma de inclusión digital?
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
-Respuesta:
+Respuesta: 
+No se debe compartir información sin verificar porque es el deber más importante que tenemos para una convivencia digital sana, además si compartimos datos falsos estaríamos desinformando incluso causando daños a terceros. La accesibilidad es un pilar fundamental para no sólo estar conectados sino que se permite que seamos escuchados, así la tecnología se convierte en un puente real para la población influya en las decisiones públicas y ejerza sus derechos de forma activa y equitativa. 
